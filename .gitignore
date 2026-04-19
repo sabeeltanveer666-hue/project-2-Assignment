@@ -1,0 +1,7 @@
+/uploads/
+/.idea/
+/.vscode/
+*.log
+*.zip
+Thumbs.db
+Desktop.ini

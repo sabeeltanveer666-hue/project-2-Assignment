@@ -1,0 +1,17 @@
+GitHub steps for Sabeel Tanveer CC204531
+
+1. Create a new repository on GitHub.
+2. Open Git Bash or terminal in this project folder.
+3. Run these commands:
+
+git init
+git add .
+git commit -m "created project files"
+git commit --allow-empty -m "added database setup"
+git commit --allow-empty -m "added xml import and export"
+git commit --allow-empty -m "finished inventory tracker"
+git branch -M main
+git remote add origin YOUR_GITHUB_REPOSITORY_LINK
+git push -u origin main
+
+Replace YOUR_GITHUB_REPOSITORY_LINK with your own repo link.

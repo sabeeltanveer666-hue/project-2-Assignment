@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory>
+    <product>
+        <product_name>Marker</product_name>
+        <category>Stationery</category>
+        <quantity>3</quantity>
+        <price>2.50</price>
+    </product>
+    <product>
+        <product_name>Keyboard</product_name>
+        <category>Electronics</category>
+        <quantity>7</quantity>
+        <price>18.99</price>
+    </product>
+</inventory>
